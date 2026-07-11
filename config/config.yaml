@@ -1,0 +1,24 @@
+# 블로그 기본 설정
+blog:
+  default_status: "draft"      # draft | publish
+  default_category_id: 1       # 미분류 카테고리 ID
+  max_images_per_post: 3       # 글당 최대 미디어(이미지) 업로드 수
+  language: "ko"               # 기본 작성 언어 (ko | en)
+
+# AI 콘텐츠 생성 설정
+ai:
+  default_provider: "openai"   # openai | anthropic
+  openai:
+    model: "gpt-4o"
+    temperature: 0.7
+    max_tokens: 3000
+  anthropic:
+    model: "claude-3-5-sonnet-latest"
+    temperature: 0.7
+    max_tokens: 3000
+
+# 검색 최적화(SEO) 및 발행 설정
+seo:
+  min_word_count: 1000         # 글자 수 최소 기준 (단어 수)
+  add_toc: true                # 본문 시작 전 목차(TOC) 생성 여부
+  add_faq: true                # 본문 하단 FAQ 추가 여부
