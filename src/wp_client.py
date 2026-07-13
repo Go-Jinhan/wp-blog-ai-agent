@@ -26,7 +26,7 @@ class WordPressClient:
         # 사이트 URL 정규화 (끝에 슬래시 제거)
         self.site_url = self.site_url.rstrip("/")
         # rest_route 쿼리파라미터 방식 API 베이스 경로 설정
-        self.api_base = f"{self.site_url}/index.php?rest_route="
+        self.api_base = f"{self.site_url}/index.php?rest_route"
         self.auth = HTTPBasicAuth(self.username, self.app_password)
 
     def _get_url(self, route):
