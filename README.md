@@ -4,12 +4,12 @@
 
 **OpenAI로 SEO 최적화 글을 생성하고, WordPress REST API로 Rank Math 메타까지 한 번에 발행하는 블로그 자동화 에이전트**
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o-412991?logo=openai&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-REST%20API-21759B?logo=wordpress&logoColor=white)
-![Rank Math](https://img.shields.io/badge/Rank%20Math-SEO-F5A623)
-![Gutenberg](https://img.shields.io/badge/Gutenberg-Block%20Markup-1E1E1E?logo=wordpress&logoColor=white)
-![Status](https://img.shields.io/badge/status-prototype-orange)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white&labelColor=3776AB)
+![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o-412991?logo=openai&logoColor=white&labelColor=412991)
+![WordPress](https://img.shields.io/badge/WordPress-REST%20API-21759B?logo=wordpress&logoColor=white&labelColor=21759B)
+![Rank Math](https://img.shields.io/badge/Rank%20Math-SEO-F5A623?labelColor=F5A623)
+![Gutenberg](https://img.shields.io/badge/Gutenberg-Block%20Markup-1E1E1E?logo=wordpress&logoColor=white&labelColor=1E1E1E)
+![Status](https://img.shields.io/badge/status-prototype-orange?labelColor=EA580C)
 
 </div>
 
